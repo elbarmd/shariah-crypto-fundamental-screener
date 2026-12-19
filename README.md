@@ -15,19 +15,28 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **No Gharar & Maysir:** Excludes perpetual DEXs, futures, options, prediction markets, and gambling.
 - **No Pure Speculation:** Excludes memecoins without utility and hype-driven projects lacking real cash flow.
 
+### 3. Tracking Tiers (Core vs. Early Asymmetric)
+- **Core Value:** Established protocols with high, consistent revenue, strong liquidity, and proven value accrual.
+- **Early Asymmetric:** Early-stage projects meeting four public signals:
+  - **Active Team:** Recent GitHub commits (last 30–60 days), regular product releases, and responsive technical channels.
+  - **Revenue Floor ($100K+/yr):** Proof of paying customers with growing quarter-over-quarter traction.
+  - **Early Valuation:** Low FDV (e.g., under $50M) with manageable unlock and inflation pressure over the next 6–12 months.
+  - **Early Value Accrual:** Clear, live tokenomics routing value to holders—even if absolute dollar amounts are still small.
+
 ---
 
 ## Screener Template
 
-| Project | Sector | Shariah Status | FDV (USD) | Annualized Revenue (USD) | FDV / Revenue | MC / FDV | Value Accrual Mechanism | Notes |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
-| `Project A` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Buyback & Burn` | `TBD` |
-| `Project B` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Fee Burn` | `TBD` |
+| Project | Tier | Sector | Shariah Status | FDV (USD) | Annualized Revenue (USD) | FDV / Revenue | MC / FDV | Value Accrual Mechanism | Notes |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Project A` | `Core Value` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Buyback & Burn` | `TBD` |
+| `Project B` | `Early Asymmetric` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Fee Burn` | `TBD` |
 
 ---
 
 ## Roadmap
 - [x] Initialize repository & `README.md` framework
+- [x] Add **Core Value** vs. **Early Asymmetric** tracking tiers
 - [ ] Define sector-specific FDV/Revenue benchmarks
 - [ ] Add **Annual Dilution / Unlock Risk** scoring rubric
 - [ ] Build a clean dashboard (`index.html`) via GitHub Pages
@@ -37,5 +46,6 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 
 ## Update Log
 - **Day 1 (Dec 18, 2026):** Initialized `README.md` framework, fundamental criteria, Shariah filter, and blank screener template.
+- **Day 2 (Dec 19, 2026):** Added **Early Asymmetric** tier criteria (active team check, $100K+ revenue floor, early FDV, early value accrual) and updated screener template.
 
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
