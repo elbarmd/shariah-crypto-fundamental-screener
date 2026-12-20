@@ -25,6 +25,19 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 
 ---
 
+## Sector-Specific FDV / Revenue Benchmarks
+
+| Sector | Attractive (Value) | Fair / Neutral | Expensive (Rich) | Key Qualitative Check |
+| :--- | :---: | :---: | :---: | :--- |
+| **DePIN (Data / Hardware / Spatial)** | `< 20x` | `20x – 50x` | `> 50x` | B2B enterprise client retention & gross margin |
+| **Compute / Decentralized AI** | `< 30x` | `30x – 80x` | `> 80x` | Sustained GPU/compute demand & burn-to-mint ratio |
+| **L1 / Smart Contract Networks** | `< 50x` | `50x – 150x` | `> 150x` | Organic fee generation & developer retention |
+| **Middleware / Interoperability / Data** | `< 25x` | `25x – 60x` | `> 60x` | Enterprise lock-in & direct fee capture |
+
+> *Note:* For **Early Asymmetric** projects ($100K–$1M ARR), slightly higher multiples may be acceptable if quarter-over-quarter revenue growth exceeds 30–50%.
+
+---
+
 ## Screener Template
 
 | Project | Tier | Sector | Shariah Status | FDV (USD) | Annualized Revenue (USD) | FDV / Revenue | MC / FDV | Value Accrual Mechanism | Notes |
@@ -37,7 +50,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 ## Roadmap
 - [x] Initialize repository & `README.md` framework
 - [x] Add **Core Value** vs. **Early Asymmetric** tracking tiers
-- [ ] Define sector-specific FDV/Revenue benchmarks
+- [x] Define sector-specific FDV/Revenue benchmarks
 - [ ] Add **Annual Dilution / Unlock Risk** scoring rubric
 - [ ] Build a clean dashboard (`index.html`) via GitHub Pages
 - [ ] Integrate automated Python script for public API data (DefiLlama / CoinGecko)
@@ -47,5 +60,6 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 ## Update Log
 - **Day 1 (Dec 18, 2026):** Initialized `README.md` framework, fundamental criteria, Shariah filter, and blank screener template.
 - **Day 2 (Dec 19, 2026):** Added **Early Asymmetric** tier criteria (active team check, $100K+ revenue floor, early FDV, early value accrual) and updated screener template.
+- **Day 3 (Dec 20, 2026):** Added sector-specific **FDV / Revenue** benchmark table (DePIN, Compute/AI, L1, Middleware).
 
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
