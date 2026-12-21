@@ -38,12 +38,22 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 
 ---
 
+## Annual Dilution / Unlock Risk Rubric
+
+| Risk Score | MC / FDV Ratio | 12-Month Supply Inflation | Unlock Profile | Action / Weighting |
+| :--- | :---: | :---: | :--- | :--- |
+| **Low (Green)** | `> 75%` | `< 5%` | Mostly circulated; minimal VC/team cliffs | Safe for **Core Value** sizing |
+| **Moderate (Yellow)** | `40% – 75%` | `5% – 15%` | Linear vesting; steady ecosystem emissions | Require **revenue/burn** to outpace emissions |
+| **High (Red)** | `< 40%` | `> 15%` | Heavy upcoming VC/team cliff unlocks | Cap as small **Early Asymmetric** bet or skip |
+
+---
+
 ## Screener Template
 
-| Project | Tier | Sector | Shariah Status | FDV (USD) | Annualized Revenue (USD) | FDV / Revenue | MC / FDV | Value Accrual Mechanism | Notes |
-| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
-| `Project A` | `Core Value` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Buyback & Burn` | `TBD` |
-| `Project B` | `Early Asymmetric` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `e.g., Fee Burn` | `TBD` |
+| Project | Tier | Sector | Shariah Status | FDV (USD) | Annualized Revenue (USD) | FDV / Revenue | MC / FDV | Dilution Risk | Value Accrual Mechanism | Notes |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| `Project A` | `Core Value` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `Low` | `e.g., Buyback & Burn` | `TBD` |
+| `Project B` | `Early Asymmetric` | `Sector` | `Pending` | `TBD` | `TBD` | `TBD` | `TBD` | `Moderate` | `e.g., Fee Burn` | `TBD` |
 
 ---
 
@@ -51,7 +61,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - [x] Initialize repository & `README.md` framework
 - [x] Add **Core Value** vs. **Early Asymmetric** tracking tiers
 - [x] Define sector-specific FDV/Revenue benchmarks
-- [ ] Add **Annual Dilution / Unlock Risk** scoring rubric
+- [x] Add **Annual Dilution / Unlock Risk** scoring rubric
 - [ ] Build a clean dashboard (`index.html`) via GitHub Pages
 - [ ] Integrate automated Python script for public API data (DefiLlama / CoinGecko)
 
@@ -61,5 +71,6 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **Day 1 (Dec 18, 2026):** Initialized `README.md` framework, fundamental criteria, Shariah filter, and blank screener template.
 - **Day 2 (Dec 19, 2026):** Added **Early Asymmetric** tier criteria (active team check, $100K+ revenue floor, early FDV, early value accrual) and updated screener template.
 - **Day 3 (Dec 20, 2026):** Added sector-specific **FDV / Revenue** benchmark table (DePIN, Compute/AI, L1, Middleware).
+- **Day 4 (Dec 21, 2026):** Added **Annual Dilution / Unlock Risk** scoring rubric (Green/Yellow/Red) and updated the screener template column.
 
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
