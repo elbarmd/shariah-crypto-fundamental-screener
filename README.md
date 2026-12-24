@@ -62,7 +62,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - [x] Add **Core Value** vs. **Early Asymmetric** tracking tiers
 - [x] Define sector-specific FDV/Revenue benchmarks
 - [x] Add **Annual Dilution / Unlock Risk** scoring rubric
-- [ ] Build a clean dashboard (`index.html`) via GitHub Pages
+- [x] Build a clean dashboard (`index.html`) via GitHub Pages
 - [ ] Integrate automated Python script for public API data (DefiLlama / CoinGecko)
 
 ---
@@ -72,5 +72,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **Day 2 (Dec 19, 2026):** Added **Early Asymmetric** tier criteria (active team check, $100K+ revenue floor, early FDV, early value accrual) and updated screener template.
 - **Day 3 (Dec 20, 2026):** Added sector-specific **FDV / Revenue** benchmark table (DePIN, Compute/AI, L1, Middleware).
 - **Day 4 (Dec 21, 2026):** Added **Annual Dilution / Unlock Risk** scoring rubric (Green/Yellow/Red) and updated the screener template column.
+- **Day 5 (Dec 22, 2026):** Created initial `index.html` dashboard template displaying screening filters and placeholder project table.
+- **Day 6 (Dec 24, 2026):** Updated roadmap/log and prepared `index.html` for live hosting via GitHub Pages.
 
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
