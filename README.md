@@ -63,7 +63,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - [x] Define sector-specific FDV/Revenue benchmarks
 - [x] Add **Annual Dilution / Unlock Risk** scoring rubric
 - [x] Build a clean dashboard (`index.html`) via GitHub Pages
-- [ ] Integrate automated Python script for public API data (DefiLlama / CoinGecko)
+- [x] Integrate automated Python script for public API data (DefiLlama / CoinGecko)
 
 ---
 
@@ -74,5 +74,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **Day 4 (Dec 21, 2026):** Added **Annual Dilution / Unlock Risk** scoring rubric (Green/Yellow/Red) and updated the screener template column.
 - **Day 5 (Dec 22, 2026):** Created initial `index.html` dashboard template displaying screening filters and placeholder project table.
 - **Day 6 (Dec 24, 2026):** Updated roadmap/log and prepared `index.html` for live hosting via GitHub Pages.
-
+- **Day 7 (Dec 25, 2026):** Created `fetch_data.py` script to pull live public market data (price, Market Cap, FDV, MC/FDV) from the CoinGecko API.
+- **Day 8 (Dec 26, 2026):** Updated `README.md` roadmap and log to reflect automated data-fetching milestone.
+  
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
