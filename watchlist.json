@@ -1,0 +1,42 @@
+[
+  {
+    "id": "near",
+    "symbol": "NEAR",
+    "name": "NEAR Protocol",
+    "tier": "Core Value",
+    "sector": "L1 / Smart Contract Networks",
+    "shariah_status": "Pending Review",
+    "value_accrual": "Fee Burn",
+    "defillama_slug": "near"
+  },
+  {
+    "id": "render-token",
+    "symbol": "RENDER",
+    "name": "Render",
+    "tier": "Core Value",
+    "sector": "Compute / Decentralized AI",
+    "shariah_status": "Pending Review",
+    "value_accrual": "Burn & Mint Equilibrium",
+    "defillama_slug": "render-network"
+  },
+  {
+    "id": "quant-network",
+    "symbol": "QNT",
+    "name": "Quant",
+    "tier": "Core Value",
+    "sector": "Middleware / Interoperability / Data",
+    "shariah_status": "Pending Review",
+    "value_accrual": "Enterprise License Lock",
+    "defillama_slug": null
+  },
+  {
+    "id": "bittensor",
+    "symbol": "TAO",
+    "name": "Bittensor",
+    "tier": "Core Value",
+    "sector": "Compute / Decentralized AI",
+    "shariah_status": "Pending Review",
+    "value_accrual": "Subnet Demand / Registration Burn",
+    "defillama_slug": null
+  }
+]
