@@ -76,5 +76,8 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **Day 6 (Dec 24, 2026):** Updated roadmap/log and prepared `index.html` for live hosting via GitHub Pages.
 - **Day 7 (Dec 25, 2026):** Created `fetch_data.py` script to pull live public market data (price, Market Cap, FDV, MC/FDV) from the CoinGecko API.
 - **Day 8 (Dec 26, 2026):** Updated `README.md` roadmap and log to reflect automated data-fetching milestone.
+- **Day 9 (Dec 27, 2026):** Created `watchlist.json` to centralize tracked Shariah-screened assets, tiers, sectors, and value accrual mechanisms.
+- **Day 10 (Dec 28, 2026):** Refactored `fetch_data.py` to load token IDs and metadata dynamically from `watchlist.json`.
+- **Day 11 (Dec 29, 2026):** Updated `README.md` Update Log with watchlist and dynamic script milestones.
   
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
