@@ -79,5 +79,7 @@ Personal framework and tracker for evaluating cryptocurrency projects based on r
 - **Day 9 (Dec 27, 2026):** Created `watchlist.json` to centralize tracked Shariah-screened assets, tiers, sectors, and value accrual mechanisms.
 - **Day 10 (Dec 28, 2026):** Refactored `fetch_data.py` to load token IDs and metadata dynamically from `watchlist.json`.
 - **Day 11 (Dec 29, 2026):** Updated `README.md` Update Log with watchlist and dynamic script milestones.
-  
+- **Day 12 (Dec 30, 2026):** Upgraded `fetch_data.py` to pull annualized revenue from the DefiLlama API and calculate **FDV / Rev** multiples.
+- **Day 13 (Dec 31, 2026):** Updated `README.md` Update Log with DefiLlama revenue integration milestone.
+    
 > **Disclaimer:** Public repository maintained strictly for personal research and educational purposes. Nothing here constitutes financial advice.
